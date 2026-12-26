@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Cannelle veggie &amp; co. | Brasília</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--c:#1d1a19;--ch:#2b2624;--r:#c8284e;--rl:#f59ab1;--f:#6f9a2e;--o:#f39a2b;--cr:#f8f1e6;--cr2:#efe4d2;--m:18px}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font-family:Figtree,sans-serif;background:var(--cr);color:var(--c);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:Shrikhand,serif;font-weight:400;line-height:1.12}
+section,footer{padding:72px var(--m)}
+.w{max-width:1120px;margin:0 auto}
+.bt{display:inline-block;background:var(--r);color:#fff;font-weight:800;padding:15px 24px;border-radius:6px;text-decoration:none;border:2px solid var(--r)}
+.bt.o{background:var(--o);border-color:var(--o);color:var(--c)}
+.bt.v{background:transparent;color:var(--cr);border-color:var(--cr)}
+.eyebrow{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:14px}
+.escuro{background:var(--c);color:var(--cr)}
+.escuro .eyebrow{color:var(--o)}
+.claro .eyebrow{color:var(--r)}
+/* topo */
+.hero{padding:0;background:var(--c);color:var(--cr)}
+.hero .pic{aspect-ratio:1200/1050;overflow:hidden}
+.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--m) 56px}
+.hero h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--rl)}
+.hero p{max-width:30em;margin-bottom:26px;color:#ece3d6}
+.hero .bs{display:flex;flex-wrap:wrap;gap:12px}
+.marca{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--o);margin-bottom:16px}
+@media(min-width:900px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(100vh,760px);align-items:stretch}
+.hero .tx{order:1;padding:72px 56px;align-self:center}.hero .pic{order:2;aspect-ratio:auto;height:100%}}
+/* faixa */
+.faixa{background:var(--r);color:#fff;padding:22px var(--m);text-align:center;font-weight:800;font-size:18px}
+.faixa b{font-family:Shrikhand;font-weight:400;font-size:34px;margin-right:10px;vertical-align:-3px}
+/* vitrine */
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:12px}
+.sub{max-width:34em;margin-bottom:36px;color:#4a413c}
+.grade{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#fff;border-radius:0 0 14px 14px;box-shadow:6px 6px 0 var(--r);border:2px solid var(--c);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:21px}.cb p{font-size:15px;color:#4a413c;flex:1}
+.cb .bt{text-align:center;padding:12px 10px;font-size:15px}
+@media(max-width:560px){.grade{grid-template-columns:1fr}}
+@media(min-width:900px){.grade{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}}
+/* casa */
+.casa{background:var(--cr2)}
+.cg{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.cg .pic{overflow:hidden;border-radius:6px}.cg .pic img{width:100%;height:100%;object-fit:cover}
+.cg .p1{aspect-ratio:4/5}
+.frase{font-family:Shrikhand;font-size:clamp(28px,7vw,46px);line-height:1.2;color:var(--r);margin:8px 0 18px}
+@media(min-width:900px){.cg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal .pic{overflow:hidden;border-radius:6px;aspect-ratio:4/5}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .g3{grid-column:1/-1}.gal .g3 .pic{aspect-ratio:16/9}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .g3{grid-column:auto}.gal .g3 .pic{aspect-ratio:4/5}}
+/* depoimentos */
+.dps{display:grid;gap:18px}
+@media(min-width:900px){.dps{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}}
+.dp{background:var(--ch);border-left:6px solid var(--rl);padding:24px;border-radius:0 8px 8px 0}
+.st{color:var(--o);font-size:22px;letter-spacing:3px;margin-bottom:10px}
+.dp blockquote{font-size:16.5px;margin-bottom:14px}.dp figcaption{font-weight:800;color:var(--rl)}
+/* pedido */
+.ped{background:var(--f);color:var(--c)}
+.ped .eyebrow{color:var(--c)}
+form{background:var(--cr);border:2px solid var(--c);border-radius:10px;padding:24px;max-width:640px;box-shadow:8px 8px 0 var(--c)}
+fieldset{border:0;padding:0;margin-bottom:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+legend{font-weight:800;margin-bottom:12px}
+fieldset label{border:2px solid var(--c);border-radius:6px;padding:12px;display:flex;gap:8px;align-items:center;font-weight:600;background:#fff}
+fieldset label:has(input[type=checkbox]:checked){background:var(--c);color:var(--cr)}
+label:has(:focus-visible){outline:3px solid var(--r);outline-offset:2px}
+input[type=text]{width:100%;padding:13px;border:2px solid var(--c);border-radius:6px;font:inherit;margin:6px 0 16px;background:#fff}
+[data-msg]{background:var(--cr2);padding:14px;border-radius:6px;font-size:15px;margin-bottom:16px}
+form .bt{width:100%;text-align:center}
+/* duvidas */
+details{border-bottom:2px solid var(--c);padding:18px 0}
+summary{font-weight:800;font-size:18px;cursor:pointer}details p{margin-top:10px;color:#4a413c}
+/* horario */
+.hr{display:grid;gap:32px}
+@media(min-width:900px){.hr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+ul{list-style:none;padding:0}li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #5a4f4a}
+.end{font-size:19px;margin-bottom:22px}
+footer{background:var(--c);color:var(--cr);text-align:center;padding:36px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .3s;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:260px}}
+</style></head><body>
+<header class="hero">
+<div class="pic" data-abre="0"><img src="img/hero.jpg" alt="Bandeja com três sucos nos copos da Cannelle" width="1200" height="1050"></div>
+<div class="tx"><p class="marca" data-abre="1">Cannelle veggie &amp; co. · Asa Norte</p>
+<h1 data-abre="2">Sucos, sundae e doces <em>sem leite</em>.</h1>
+<p data-abre="3">Cafeteria vegana na CLN 213, em Brasília. Escolha o que quer e peça direto no WhatsApp.</p>
+<div class="bs" data-abre="4" data-cta-topo><a data-btn class="bt" href="#pedido">Monte o seu pedido</a><a data-btn class="bt v" href="#vitrine">Ver o que tem</a></div></div>
+</header>
+<div class="faixa"><b>4,5</b> nota no Google · 1.348 avaliações</div>
+<section id="vitrine" class="claro"><div class="w"><p class="eyebrow">Da casa</p><h2>O que sai do balcão</h2><p class="sub">Toque em um item e a mensagem já vai pronta para o WhatsApp.</p><div class="grade"><article class="card" data-entra="foto"><div class="pic"><img src="img/sucos.jpg" alt="Sucos coloridos" loading="lazy"></div><div class="cb"><h3>Sucos coloridos</h3><p>Laranja, verde e vermelho, servidos na bandeja em copo com a marca.</p><a data-btn class="bt" href="https://wa.me/5561999472422?text=Oi%2C%20Cannelle%21%20Vim%20pelo%20site%20e%20quero%20pedir%20os%20sucos.%20Quais%20sabores%20t%C3%AAm%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/sundae.jpg" alt="Sundae em taça" loading="lazy"></div><div class="cb"><h3>Sundae em taça</h3><p>Chantilly, calda, cereja e palitos crocantes, servido na taça.</p><a data-btn class="bt" href="https://wa.me/5561999472422?text=Oi%2C%20Cannelle%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20sundae.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/shake.jpg" alt="Milk-shake com calda" loading="lazy"></div><div class="cb"><h3>Milk-shake com calda</h3><p>Copo com a marca, chantilly e calda vermelha por cima.</p><a data-btn class="bt" href="https://wa.me/5561999472422?text=Oi%2C%20Cannelle%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20milk-shake.%20Quais%20sabores%20t%C3%AAm%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces" loading="lazy"></div><div class="cb"><h3>Vitrine de doces</h3><p>Bolos e doces expostos no balcão, com plaquinha em cada um.</p><a data-btn class="bt" href="https://wa.me/5561999472422?text=Oi%2C%20Cannelle%21%20Vim%20pelo%20site%20e%20quero%20ver%20os%20doces%20da%20vitrine.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa claro"><div class="w cg"><div class="pic p1" data-entra="foto"><div class="pic"><img src="img/parede.jpg" alt="Parede de concreto com o logo Cannelle veggie &amp; co." loading="lazy"></div></div>
+<div><p class="eyebrow">A casa</p><p class="frase" data-palavras>Um canto na CLN 213 para comer bem, sem leite.</p><p>Fachada com o letreiro da Cannelle, mesas na varanda e o balcão de doces logo na entrada.</p></div></div></section>
+<section class="claro" style="padding-top:0"><div class="w"><p class="eyebrow">Por dentro e por fora</p><h2>Uma olhada na Cannelle</h2><br><div class="gal">
+<div class="pic" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Cannelle" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/copo.jpg" alt="Letreiro Cannelle na parede escura do balcão" loading="lazy"></div></div>
+<div class="g3" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão com luminárias e mesas" loading="lazy"></div></div></div></div></section>
+<section class="escuro"><div class="w"><p class="eyebrow">Quem foi</p><h2>Quem deu 5 estrelas</h2><p class="sub" style="color:#ddd2c4">Avaliações reais de clientes no Google.</p><div class="dps"><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Que alegria foi achar uma loja especializada em doces e salgados para quem tem alergia a leite!<br><br>É muita variedade e muitos pratos ótimos, que até pessoas sem restrições alimentares gostaram. Sou fã do curau (só em junho), cinnamon roll, bolo de laranja e milho, os shakes, dentre outros.<br><br>O legal também é que o menu deixa claro quando tem traços de alergênicos, algo raro de ver.</blockquote><figcaption>Bia K. · no Google</figcaption></figure><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Adorei conhecer!<br>Para quem gosta de cafeteria, vai adorar. é uma opção melhor que a outra.<br>Pratos lindos, gostosos e com preços justos, e claro, tudo vegano. O açúcar na medida certa também!<br>O Sundae é incrível!<br>Nossa, até o banheiro é bem cuidado e cheirosinho!<br>Equipe ótima, simpática! Amei!!!!</blockquote><figcaption>Ray · no Google</figcaption></figure><figure class="dp"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Para pessoas que tem algum intolerância à lactose ou outras, esse lugar é perfeito! Além das iguarias deliciosas e um atendimento nota 10 o lugar é fantástico!</blockquote><figcaption>Willians P. · no Google</figcaption></figure></div></div></section>
+<section id="pedido" class="ped"><div class="w"><p class="eyebrow">Pedido</p><h2>Monte o seu pedido</h2><p class="sub" style="color:var(--c)">Marque o que quer, a mensagem se escreve sozinha.</p>
+<form data-pedido="5561999472422" data-oi="Oi, Cannelle! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Sucos" checked>Sucos</label><label><input type="checkbox" value="Sundae">Sundae</label><label><input type="checkbox" value="Milk-shake">Milk-shake</label><label><input type="checkbox" value="Doces da vitrine">Doces da vitrine</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Cannelle! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5561999472422" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="claro"><div class="w"><p class="eyebrow">Dúvidas</p><h2>Perguntas comuns</h2><br><details><summary>Como faço o pedido?</summary><p>Escolha o que quer em “Monte o seu pedido” e toque em enviar: a mensagem vai pronta para o WhatsApp da Cannelle.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>Todos os dias, das 08:30 às 20:00.</p></details><details><summary>Dá para ir aí?</summary><p>Dá sim: SHCN CLN 213 Bloco A, Lojas 21 a 25, Plano Piloto, Brasília.</p></details><details><summary>A casa tem opção vegana?</summary><p>A Cannelle se apresenta como “veggie & co.”. Para saber o que serve hoje, chame no WhatsApp.</p></details></div></section>
+<section class="escuro"><div class="w hr"><div><p class="eyebrow">Onde</p><h2>Venha tomar um suco</h2><br><p class="end">SHCN CLN 213 Bloco A, Lojas 21 a 25<br>Plano Piloto, Brasília - DF<br>70872-510</p><a data-btn class="bt o" href="https://wa.me/5561999472422?text=Oi%2C%20Cannelle%21%20Vim%20pelo%20site%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<div><p class="eyebrow">Horário</p><ul><li><span>Segunda</span><b>08:30 – 20:00</b></li><li><span>Terça</span><b>08:30 – 20:00</b></li><li><span>Quarta</span><b>08:30 – 20:00</b></li><li><span>Quinta</span><b>08:30 – 20:00</b></li><li><span>Sexta</span><b>08:30 – 20:00</b></li><li><span>Sábado</span><b>08:30 – 20:00</b></li><li><span>Domingo</span><b>08:30 – 20:00</b></li></ul></div></div></section>
+<footer>Cannelle veggie &amp; co. · (61) 99947-2422</footer>
+<a data-btn class="bt fixo" id="fixo" href="#pedido">Montar o pedido</a>
+<script>var fx=document.getElementById('fixo');addEventListener('scroll',function(){fx.classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
